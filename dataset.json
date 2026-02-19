@@ -1,0 +1,164 @@
+[
+  {
+    "event": "privilege_escalation",
+    "severity": 0.69,
+    "timestamp": 1771500878.594413,
+    "synthetic": true
+  },
+  {
+    "event": "privilege_escalation",
+    "severity": 0.96,
+    "timestamp": 1771500878.5944178,
+    "synthetic": true
+  },
+  {
+    "event": "data_exfil",
+    "severity": 0.89,
+    "timestamp": 1771500878.594421,
+    "synthetic": true
+  },
+  {
+    "event": "privilege_escalation",
+    "severity": 0.77,
+    "timestamp": 1771500878.594427,
+    "synthetic": true
+  },
+  {
+    "event": "privilege_escalation",
+    "severity": 0.54,
+    "timestamp": 1771500878.594429,
+    "synthetic": true
+  },
+  {
+    "event": "data_exfil",
+    "severity": 0.64,
+    "timestamp": 1771500878.594431,
+    "synthetic": true
+  },
+  {
+    "event": "privilege_escalation",
+    "severity": 0.87,
+    "timestamp": 1771500878.594433,
+    "synthetic": true
+  },
+  {
+    "event": "data_exfil",
+    "severity": 0.51,
+    "timestamp": 1771500878.5944371,
+    "synthetic": true
+  },
+  {
+    "event": "privilege_escalation",
+    "severity": 0.63,
+    "timestamp": 1771500878.594444,
+    "synthetic": true
+  },
+  {
+    "event": "auth_fail",
+    "severity": 0.83,
+    "timestamp": 1771500878.5944462,
+    "synthetic": true
+  },
+  {
+    "event": "data_exfil",
+    "severity": 0.91,
+    "timestamp": 1771500878.5944545,
+    "synthetic": true
+  },
+  {
+    "event": "auth_fail",
+    "severity": 0.52,
+    "timestamp": 1771500878.5944583,
+    "synthetic": true
+  },
+  {
+    "event": "data_exfil",
+    "severity": 0.54,
+    "timestamp": 1771500878.5944617,
+    "synthetic": true
+  },
+  {
+    "event": "privilege_escalation",
+    "severity": 0.62,
+    "timestamp": 1771500878.5944636,
+    "synthetic": true
+  },
+  {
+    "event": "data_exfil",
+    "severity": 0.77,
+    "timestamp": 1771500878.5944653,
+    "synthetic": true
+  },
+  {
+    "event": "auth_fail",
+    "severity": 0.81,
+    "timestamp": 1771500878.594472,
+    "synthetic": true
+  },
+  {
+    "event": "privilege_escalation",
+    "severity": 0.78,
+    "timestamp": 1771500878.594474,
+    "synthetic": true
+  },
+  {
+    "event": "privilege_escalation",
+    "severity": 0.76,
+    "timestamp": 1771500878.5944834,
+    "synthetic": true
+  },
+  {
+    "event": "data_exfil",
+    "severity": 0.59,
+    "timestamp": 1771500878.5944853,
+    "synthetic": true
+  },
+  {
+    "event": "privilege_escalation",
+    "severity": 0.8,
+    "timestamp": 1771500878.5944889,
+    "synthetic": true
+  },
+  {
+    "event": "privilege_escalation",
+    "severity": 0.67,
+    "timestamp": 1771500878.5944908,
+    "synthetic": true
+  },
+  {
+    "event": "privilege_escalation",
+    "severity": 0.89,
+    "timestamp": 1771500878.5944946,
+    "synthetic": true
+  },
+  {
+    "event": "data_exfil",
+    "severity": 0.87,
+    "timestamp": 1771500878.5944977,
+    "synthetic": true
+  },
+  {
+    "event": "auth_fail",
+    "severity": 0.59,
+    "timestamp": 1771500878.594501,
+    "synthetic": true
+  },
+  {
+    "event": "privilege_escalation",
+    "severity": 0.8,
+    "timestamp": 1771500878.5945032,
+    "synthetic": true
+  },
+  {
+    "event": "auth_fail",
+    "severity": 0.96,
+    "timestamp": 1771500878.5945053,
+    "synthetic": true
+  },
+  {
+    "event": "privilege_escalation",
+    "severity": 0.51,
+    "timestamp": 1771500878.5945072,
+    "synthetic": true
+  }
+]
